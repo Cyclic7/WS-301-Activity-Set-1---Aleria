@@ -1,0 +1,73 @@
+<script>
+// Set 1
+function sayHello() {
+    console.log("Hello, JavaScript!");
+}
+
+function addNumbers() {
+    let a = 8;
+    let b = 12;
+
+    let sum = a + b;
+    console.log(`The sum of ${a} and ${b} is: ${sum}`);
+}
+
+sayHello();
+addNumbers();
+
+// Part 2
+function introduce(name, age) {
+    console.log(`My name is ${name} and I am ${age} years old.`);
+}
+introduce("Eve", 21);
+introduce("Exe", 25);
+introduce("Ene", 19);
+
+// Part 3
+function square(number) {
+    let res = number * number;
+    return res;
+}
+console.log(`The squared value is ${square(5)}`);
+
+function isEven(number) {
+    if (number % 2 === 0) {
+        return true;
+    } else {
+        return false;
+    }
+}
+console.log(`Number 15 is even: ${isEven(15)}`);
+console.log(`Number 4 is even: ${isEven(4)}`);
+
+// Part 4
+function multiply(num1, num2) {
+    return num1 * num2;
+}
+
+function calculateTotal(price, quality) {
+    let total = multiply(price, quality);
+    let totalAddedTax = total * 1.1;
+    return totalAddedTax;
+}
+console.log(`Total price with tax of 10%: ${calculateTotal(15, 3).toFixed(2)}`);
+
+// Part 5
+let course = "JavaScript Basics";
+
+function printCourse() {
+    console.log(course);
+    let topic = "Function"
+}
+printCourse();
+// console.log(topic); 
+// Variable topic won't work sir Lyod since this is supposed to be declared within it's own scope since it's a local variable
+
+// Part 6
+// console.log(sample); // sample is not defined yet, returned nothing
+let sample = "Hoisted";
+console.log(sample);
+
+// Note: I've commented out some codes sir for functionality throughout the coding proccess
+
+</script>
